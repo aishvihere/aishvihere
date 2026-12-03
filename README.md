@@ -1,22 +1,54 @@
 # Hi, I'm Aishvi 👋
 
-I'm a student exploring data science and machine learning by actually building things, not just following tutorials. I like taking something I just learned (a model, a library, a technique) and turning it into a small end-to-end project I can poke at and break.
+**Data Scientist Intern at RAEH** (a physiological AI and wearable biosignal startup) · **B.Tech in Electronics & Communication Engineering** (2025, CGPA 8.9) · New Delhi, India
 
-Right now I'm mostly interested in applied ML on real-world signals/data (health data, documents, text) and in how LLM-based agents are built, not just prompted.
+I build machine learning and LLM applications end to end, from messy raw data to something you can actually run. At work, I test models on unseen data to improve how well they generalise. Outside it, I like taking something I've just learned and turning it into a project I can poke at, break and make better. My favourite moment is watching code turn into something that feels a little like art.
 
-## Some projects I've built
+[LinkedIn](https://www.linkedin.com/in/aishvi-tomar-364997215)
 
-- **[sleep-apnea-ecg-detection](https://github.com/aishvihere/sleep-apnea-ecg-detection)** — Detects sleep apnea minute-by-minute from a single ECG lead. Full pipeline: signal filtering, 22 hand-crafted features (HRV, frequency-domain, nonlinear), XGBoost evaluated with leave-one-subject-out CV, explained with SHAP. ROC-AUC 0.76 — written up honestly, limitations included.
-- **[ai-video-assistant](https://github.com/aishvihere/ai-video-assistant)** — Turns a YouTube video or audio file into a summary, action items, decisions, and a chat you can ask follow-up questions to (RAG over the transcript).
-- **[langgraph-agentic-ai](https://github.com/aishvihere/langgraph-agentic-ai)** — Working through how LangGraph handles state, memory, and branching logic for agentic workflows, with a small chatbot as the playground.
-- **[Bank-management-Project](https://github.com/aishvihere/Bank-management-Project)** — A banking operations REST API (FastAPI) with account creation, auth, deposits/withdrawals, and validation rules — practicing OOP and clean API design.
-- **[Student-Salary-Prediction](https://github.com/aishvihere/Student-Salary-Prediction)** — Gradient boosting model predicting salary from student profile data.
-- **[Working-with-pipelines](https://github.com/aishvihere/Working-with-pipelines)** — scikit-learn pipelines + transformers on the Titanic dataset, with a serialized model to mimic production-style inference.
+## Featured projects
 
-## What I work with
+### 1. [ASHAA: Grounded Medical Assistant for India](https://github.com/aishvihere/ashaa-health-assistant) · [Live demo](https://ashaa-health-assistant.duckdns.org)
+A multi-agent RAG assistant that answers health and nutrition questions from trusted sources (ICMR, WHO/CDC, MedlinePlus), cites them, and says so when they don't cover the question.
+- Safety first: an emergency guard, local PII redaction, a lab-report reader and human approval before health calculators run
+- Evaluated with LangSmith: context precision 0.94, faithfulness 0.84, and 25/25 emergencies caught on a 50-case guard eval
+- Deployed on AWS EC2 with Docker, Caddy and FastAPI
 
-Python, pandas/NumPy, scikit-learn, XGBoost, SHAP, FastAPI, LangChain/LangGraph, SQL, Git
+`LangGraph` `Qdrant` `FastAPI` `OpenAI` `Presidio` `Docker` `AWS`
+
+### 2. [AI Meeting & Video Assistant](https://github.com/aishvihere/ai-video-assistant)
+Turns a YouTube link, meeting recording or audio file into a summary, action items, decisions and questions, with a chat to ask follow-ups about the transcript. Supports English and Hinglish.
+
+`LangChain` `Whisper` `Sarvam AI` `ChromaDB` `Pydantic` `Streamlit`
+
+### 3. [Sleep Apnea Detection from ECG](https://github.com/aishvihere/sleep-apnea-ecg-detection)
+Flags sleep apnea minute by minute from a single-lead ECG: signal filtering, HRV, frequency-domain and nonlinear features, and XGBoost explained with SHAP. Validated with leave-one-subject-out cross-validation (ROC-AUC 0.76), with limitations documented.
+
+`Python` `SciPy` `XGBoost` `Optuna` `SHAP`
+
+## More projects
+
+| Project | What it is |
+|---|---|
+| [LangGraph Agentic AI](https://github.com/aishvihere/langgraph-agentic-ai) | Mini learning projects, such as an essay analyser, a chatbot with memory and a tweet generator, where I apply my understanding of LangGraph fundamentals |
+| [Bank Management Project](https://github.com/aishvihere/Bank-management-Project) | REST API for accounts, deposits and withdrawals, built with FastAPI and OOP |
+| [Student Salary Prediction](https://github.com/aishvihere/Student-Salary-Prediction) | Gradient boosting model that predicts salary from student profile data |
+| [Working with Pipelines](https://github.com/aishvihere/Working-with-pipelines) | scikit-learn pipelines and transformers on the Titanic dataset |
+| [Learning DVC](https://github.com/aishvihere/learning_DVC) | Hands-on practice with data version control using DVC and Git |
+
+## Toolbox
+
+- **Languages & data:** Python, SQL, MySQL, pandas, NumPy, Tableau
+- **Machine learning:** scikit-learn, XGBoost, PyTorch, Keras, Transformers, CNN/LSTM/GRU
+- **LLMs & agents:** LangGraph, LangChain, RAG, Qdrant, ChromaDB, FAISS, OpenAI API, LangSmith
+- **Deployment:** FastAPI, Docker, AWS EC2, Streamlit, Git
 
 ## Currently learning
 
-DVC and basic MLOps workflows, more about evaluating LLM agents properly instead of eyeballing outputs.
+- MLOps systems: data and model versioning with DVC, experiment tracking and CI/CD
+- Ready-to-deploy tools for taking models and LLM apps to production
+- More about evaluating LLM agents properly instead of eyeballing outputs
+
+## Beyond the code
+
+Editorial Committee Chairperson at IEEE SOC (2024), where I took the annual ICON magazine from planning to publication, and 1st Runner-Up at the CODE4CAUSE Hackathon (2023).
