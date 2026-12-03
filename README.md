@@ -28,7 +28,7 @@ Flags sleep apnea minute by minute from a single-lead ECG: signal filtering, HRV
 
 `Python` `SciPy` `XGBoost` `Optuna` `SHAP`
 
-### 4. [Forest and Air Quality Forecasting for India](https://github.com/aishvihere/deforestation-aqi-forecasting)
+### 4. [Forest and Air Quality Forecasting for India](https://github.com/aishvihere/deforestation-aqi-forecasting) · [Live demo](https://forecastcoverair.streamlit.app/)
 Forecasts Delhi's air quality up to seven days ahead, plus state-wise tree cover loss and forest carbon emissions, in a Streamlit dashboard. Next-day AQI error (RMSE) is 18.6% lower than a "same as today" baseline on a later test period; the annual forest models don't beat "previous year", and the project says so.
 
 `Python` `scikit-learn` `XGBoost` `Streamlit` `Plotly` `pytest`
