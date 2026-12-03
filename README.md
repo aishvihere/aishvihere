@@ -1,6 +1,8 @@
 # Hi, I'm Aishvi 👋
 
-**Data Scientist Intern at RAEH** (a physiological AI and wearable biosignal startup) · **B.Tech in Electronics & Communication Engineering** (2025, CGPA 8.9) · New Delhi, India
+**Data Scientist Intern at RAEH** (a physiological AI and wearable biosignal startup) ·
+
+*B.Tech in Electronics & Communication Engineering* (2025, CGPA 8.9) · New Delhi, India
 
 I build machine learning and LLM applications end to end, from messy raw data to something you can actually run. At work, I test models on unseen data to improve how well they generalise. Outside it, I like taking something I've just learned and turning it into a project I can poke at, break and make better. My favourite moment is watching code turn into something that feels a little like art.
 
